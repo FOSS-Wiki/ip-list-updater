@@ -1,5 +1,7 @@
 [
   { "url": "https://www.bing.com/toolbox/bingbot.json", "description": "BingBot" },
   { "url": "https://cdn.discordapp.com/ipranges/discord.json", "description": "DiscordBot" },
-  { "url": "https://developers.google.com/static/crawling/ipranges/common-crawlers.json", "description": "GoogleBot" }
+  { "url": "https://developers.google.com/static/crawling/ipranges/common-crawlers.json", "description": "GoogleBot" },
+  { "url": "https://duckduckgo.com/duckduckbot.json", "description": "DuckDuckBot"},
+  { "url": "https://help.qwant.com/qwantbot.json", "description": "Qwantbot"}
 ]
