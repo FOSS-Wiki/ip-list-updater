@@ -1,4 +1,4 @@
-# ip-list-updater
+# Cloudflare IP List Updater
 
 ## Overview
 
